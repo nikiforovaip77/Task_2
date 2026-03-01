@@ -1,0 +1,30 @@
+<div>PATCH to https://stellarburgers.education-services.ru/api/auth/user</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;email&quot;: &quot;rLmDQZLL@new.com&quot;,
+    &quot;password&quot;: &quot;EfDxeMeq&quot;,
+    &quot;name&quot;: &quot;mXEFSrCn&quot;
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTRiMDA5OTg0MjcwMDAxYmU1OWMzYiIsImlhdCI6MTc3MjQwMDY0OSwiZXhwIjoxNzcyNDAxODQ5fQ.9kB8G5N3BG8A9noaQt6qvBGFhE0iq03ADmyUq44gjyM</div>
+            <div>Accept: */*</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X PATCH &#39;https://stellarburgers.education-services.ru/api/auth/user&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YTRiMDA5OTg0MjcwMDAxYmU1OWMzYiIsImlhdCI6MTc3MjQwMDY0OSwiZXhwIjoxNzcyNDAxODQ5fQ.9kB8G5N3BG8A9noaQt6qvBGFhE0iq03ADmyUq44gjyM&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;email&quot;: &quot;rLmDQZLL@new.com&quot;,
+    &quot;password&quot;: &quot;EfDxeMeq&quot;,
+    &quot;name&quot;: &quot;mXEFSrCn&quot;
+}&#39;
+    </div>
+
